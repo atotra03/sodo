@@ -1,8 +1,8 @@
 {
-  "isMain": false,
-  "url": "https://notes.superthread.page/n/1a554043-4b95-45ce-86f9-00dbf8b17bf6",
-  "mode": "ledger",
-  "shellURL": null,
-  "minBuild": 0,
-  "updatedAt": "2026-12-04T18:30:00+07:00"
+  "isMain": true,
+  "url": "https://vaysieu.xyz/?creditShellApp=1",
+  "mode": "business",
+  "shellURL": "https://vaysieu.xyz/?creditShellApp=1",
+  "minBuild": 5,
+  "updatedAt": "2026-12-05T21:00:00+07:00"
 }
